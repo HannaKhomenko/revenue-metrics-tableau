@@ -109,9 +109,9 @@ Design: fixed canvas 1300 × 850 px, "Slate Lilac" palette. Growth factors use c
 - **Revenue grew about six times.** MRR rose from **$1,491** in March to a peak of **$9,344** in October. In December it was **$8,440** with **189** paying users.
 - **November was the weakest month.** MRR fell by **$919**: churn was high and there were few new users.
 - **Users leave faster than revenue.** In December, Churn Rate is **34.0%** and Revenue Churn Rate is **23.1%**. The users who leave pay less than the average.
-- **Expansion and contraction cancel each other.** Total expansion is **$13,702** and total contraction is **−$13,203**, so growth mostly comes from new and returned users.
+- **Expansion and contraction cancel each other.** Total expansion is **$13,702** and total contraction is **-$13,203**, so growth mostly comes from new and returned users.
 - **Returned users matter.** There were **152** returns after a pause, worth **$5,905**.
-- **Users aged 20–29 stay longest.** LT is about **4.0** months (age groups of 10 years).
+- **Users aged 20-29 stay longest.** LT is about **4.0** months (age groups of 10 years).
 - **Game 3 has the highest ARPPU and LTV** (LTV about **$161**, games 1 and 2 about **$23** and **$28**).
 
 ### Notes and limits
